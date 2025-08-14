@@ -4,3 +4,4 @@
 - [Making Programs!](Making-programs)
 - [Program Structure!](How-to-structure-your-program!)
 - [The Display Buffer](The-Display-Buffer)
+- [How to load your program!](How-to-load-your-program!)
