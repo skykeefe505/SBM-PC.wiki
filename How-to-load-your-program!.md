@@ -1,2 +1,2 @@
-To load your program, all you have to do is name your file 'd.sbm' and place it in the same directory as the python file itself.
+To load your program, all you have to do is name your file 'd.sbm' and place it in the same directory as the python file itself.  
 If your program is valid, it will run when the python file runs, if not: submit an issue with your code attached, and we'll gladly help!
