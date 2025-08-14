@@ -18,3 +18,7 @@ So first off, there’s currently 6 OP Codes (operation codes)
 * OP_LOAD
 > Loads the drive specified (arg 2) to the specified register (arg 1) eg.
 `instr(OP_LOAD, 1, 0)`
+***
+* OP_STORE
+> Inop
+***
